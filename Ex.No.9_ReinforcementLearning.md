@@ -1,10 +1,10 @@
 # Ex.No: 9  Implementation of RollarBall Design using Reinforcement Learning 
-### DATE:                                                                            
-### REGISTER NUMBER : 
+### DATE:12-12-26                                                                        
+### REGISTER NUMBER : 212225240053
 ### AIM: 
 To write a program to design RollerBall and train the Rollerbal by Reinforcement learning  in Unity 
 ### Installation Required 
-```
+
 1.Check sytem have python 3.10.0  ( if any higher version then uninstall and install python3.10.0)
 2. Open commandprompt and Create and activate Python virtualenv by
      python -m venv venv 
@@ -18,9 +18,8 @@ To write a program to design RollerBall and train the Rollerbal by Reinforcement
 6. Check mlagent version and check all the main options that you can use when launching the Python trainer by 
 pip show mlagents 
 mlagents-learn --help
-```
 ### Algorithm:
-```
+
 1.Create a new 3D Unity project
 2.Create a plane → Right-click Hierarchy > 3D Object > Plane
 3.Create an Agent (Cube)
@@ -47,7 +46,7 @@ mlagents-learn --help
 15.Run tensor board in command prompt
 tensorboard --logdir results
 16 Get the results by running the localhost on specific port ( shown in tensorboard)
-```  
+  
 ### Program:
 ```
 1. File : RollerAgent.cs 
@@ -157,10 +156,13 @@ behaviors:
     max_steps: 500000
     time_horizon: 64
     summary_freq: 10000
+```
 ### Output:
+<img width="1743" height="902" alt="image" src="https://github.com/user-attachments/assets/1822576c-d5c8-4035-b690-484bacb0f57b" />
 
 
 
+<img width="2094" height="751" alt="f318f0d3-0573-4e18-9b8b-f01214f7a4a9" src="https://github.com/user-attachments/assets/b7af9168-e19c-4601-91a6-aa27c06c253f" />
 
 
 
